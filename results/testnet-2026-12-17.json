@@ -1,0 +1,441 @@
+{
+  "network": "testnet",
+  "rpc": "https://soroban-testnet.stellar.org",
+  "protocolVersion": "30",
+  "runAt": "2026-12-17T12:13:17.411Z",
+  "versions": {
+    "soroban-sdk": "28.0.0",
+    "stellar-accounts": "0.8.0",
+    "@stellar/stellar-sdk": "17.5.0"
+  },
+  "parameters": {
+    "dailyLimitStroops": "100000000",
+    "periodLedgers": 17280,
+    "fundingStroops": "150000000",
+    "allowedTransferStroops": "25000000",
+    "overLimitTransferStroops": "80000000",
+    "inclusionFeeBidStroops": "100",
+    "feeBump": false
+  },
+  "contracts": {
+    "nativeXlmSac": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+    "ed25519Verifier": "CBDOXQE7IRH3ZXSHKAHARDBKCSDQSEJAUI4CFHWGSY7ALHH4O4WQCCDV",
+    "spendingLimitPolicy": "CCHWYD3ODPCJI7PF3UBBIWYXYQLCS6GU4BAWRIUFPJF7DORZWD7YQUFI",
+    "smartAccount": "CCJN7YUCGVMKTJWYG7WWIFNYH4SZOX3XRY5YX4WUR7FZLUXVMWR53H5W",
+    "wasmHashes": {
+      "ed25519-verifier": "92098a84a80d97e3122eb21ef27a81e931b437abe4b716ef0bbc2be00999953b",
+      "spending-limit-policy": "5ea4b31dd31d6768ad9b3fd478a7aa2820592d14ffaddd71eb73bfe734b34aa2",
+      "smart-account": "baf35a8c66ea8e543bb89bc61c2444b1a09e1851e4a795bf9f70fe58e54c25df"
+    }
+  },
+  "participants": {
+    "relayer": "GDLCI475E4M734DDZUBTU3LFRQN62YHUU3D4EG6JDLT3CWHZWRSGBQA5",
+    "recipient": "GDWDGAAVRTTDX76ZLKAA7J6WADA46LC5D7XFXXOTDFXSC3O2D3P2X5QF",
+    "ownerEd25519": "06f98aa21013a59cfcdfa09dd9618f324ae5e776cafdfda856bc8f0fca01fc7c",
+    "recoveryEd25519": "244a2b04f15ea44fcc093835771269151eba2f304bfbcbc35c03a6f89c808024"
+  },
+  "smartAccountRent": {
+    "instanceLiveUntilLedger": 6418149,
+    "prepaidDays": 7,
+    "extensionWindowDays": 30
+  },
+  "finalSmartAccountBalanceStroops": "20000000",
+  "summary": {
+    "oneTimeStroops": "184880137",
+    "sharedUpkeepStroops": "606796562",
+    "perUserDeploymentStroops": "1448197",
+    "firstOwnerTransferStroops": "2475437",
+    "perOwnerTransferStroops": "190211",
+    "perAdminTransferStroops": "935684",
+    "perFundingTransferStroops": "498603"
+  },
+  "steps": [
+    {
+      "id": "upload-wasm:ed25519-verifier",
+      "title": "Upload ed25519-verifier WASM (1544 bytes)",
+      "category": "one-time",
+      "txHash": "89c3350b4868a6271cc60c6b91c541ab690f47fd2fbe88bc7fbcff20fabe04f5",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/89c3350b4868a6271cc60c6b91c541ab690f47fd2fbe88bc7fbcff20fabe04f5",
+      "ledger": 6297093,
+      "executedAt": "2026-12-17T12:04:57.085Z",
+      "fees": {
+        "feeChargedStroops": "8163727",
+        "feeChargedXlm": "0.8163727",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "8163627",
+          "nonRefundable": "7173",
+          "refundable": "8156454",
+          "rent": "8156356"
+        },
+        "declared": {
+          "maxFee": "9391999",
+          "resourceFee": "9391899",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "1228272",
+        "resources": {
+          "instructions": 2396358,
+          "diskReadBytes": 0,
+          "writeBytes": 1644,
+          "readOnlyEntries": 0,
+          "readWriteEntries": 1
+        }
+      },
+      "wasmHash": "92098a84a80d97e3122eb21ef27a81e931b437abe4b716ef0bbc2be00999953b",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "upload-wasm:spending-limit-policy",
+      "title": "Upload spending-limit-policy WASM (16443 bytes)",
+      "category": "one-time",
+      "txHash": "4d8b007e8dd46d8943cd753628dfb20a97860ac25dc766d09638414e50c74328",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/4d8b007e8dd46d8943cd753628dfb20a97860ac25dc766d09638414e50c74328",
+      "ledger": 6297094,
+      "executedAt": "2026-12-17T12:04:57.085Z",
+      "fees": {
+        "feeChargedStroops": "42894275",
+        "feeChargedXlm": "4.2894275",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "42894175",
+          "nonRefundable": "49770",
+          "refundable": "42844405",
+          "rent": "42844307"
+        },
+        "declared": {
+          "maxFee": "49328657",
+          "resourceFee": "49328557",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "6434382",
+        "resources": {
+          "instructions": 14930529,
+          "diskReadBytes": 0,
+          "writeBytes": 16544,
+          "readOnlyEntries": 0,
+          "readWriteEntries": 1
+        }
+      },
+      "wasmHash": "5ea4b31dd31d6768ad9b3fd478a7aa2820592d14ffaddd71eb73bfe734b34aa2",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "upload-wasm:smart-account",
+      "title": "Upload smart-account WASM (48699 bytes)",
+      "category": "one-time",
+      "txHash": "16e22ec5ee22db8143b767279896ed1b8135371cab03f2fcaf86b43ffefbb54d",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/16e22ec5ee22db8143b767279896ed1b8135371cab03f2fcaf86b43ffefbb54d",
+      "ledger": 6297145,
+      "executedAt": "2026-12-17T12:09:33.443Z",
+      "fees": {
+        "feeChargedStroops": "133706287",
+        "feeChargedXlm": "13.3706287",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "133706187",
+          "nonRefundable": "141978",
+          "refundable": "133564209",
+          "rent": "133564111"
+        },
+        "declared": {
+          "maxFee": "153755672",
+          "resourceFee": "153755572",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "20049385",
+        "resources": {
+          "instructions": 42047293,
+          "diskReadBytes": 0,
+          "writeBytes": 48800,
+          "readOnlyEntries": 0,
+          "readWriteEntries": 1
+        }
+      },
+      "wasmHash": "baf35a8c66ea8e543bb89bc61c2444b1a09e1851e4a795bf9f70fe58e54c25df",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "deploy:ed25519-verifier",
+      "title": "Deploy shared ed25519-verifier",
+      "category": "one-time",
+      "txHash": "76835cbbf2422348369af78af0311a0adccd85f35c907ea2e4b63f01ab58b1f8",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/76835cbbf2422348369af78af0311a0adccd85f35c907ea2e4b63f01ab58b1f8",
+      "ledger": 6297097,
+      "executedAt": "2026-12-17T12:04:57.085Z",
+      "fees": {
+        "feeChargedStroops": "57884",
+        "feeChargedXlm": "0.0057884",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "57784",
+          "nonRefundable": "3250",
+          "refundable": "54534",
+          "rent": "54436"
+        },
+        "declared": {
+          "maxFee": "70868",
+          "resourceFee": "70768",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "12984",
+        "resources": {
+          "instructions": 633594,
+          "diskReadBytes": 0,
+          "writeBytes": 104,
+          "readOnlyEntries": 1,
+          "readWriteEntries": 1
+        }
+      },
+      "contractId": "CBDOXQE7IRH3ZXSHKAHARDBKCSDQSEJAUI4CFHWGSY7ALHH4O4WQCCDV",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "deploy:spending-limit-policy",
+      "title": "Deploy shared spending-limit-policy",
+      "category": "one-time",
+      "txHash": "796bb0306b4be7b7df926992b4c7bf86f1351939cd446498e15f60eba3b21b70",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/796bb0306b4be7b7df926992b4c7bf86f1351939cd446498e15f60eba3b21b70",
+      "ledger": 6297098,
+      "executedAt": "2026-12-17T12:04:57.085Z",
+      "fees": {
+        "feeChargedStroops": "57964",
+        "feeChargedXlm": "0.0057964",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "57864",
+          "nonRefundable": "3330",
+          "refundable": "54534",
+          "rent": "54436"
+        },
+        "declared": {
+          "maxFee": "70948",
+          "resourceFee": "70848",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "12984",
+        "resources": {
+          "instructions": 901900,
+          "diskReadBytes": 0,
+          "writeBytes": 104,
+          "readOnlyEntries": 1,
+          "readWriteEntries": 1
+        }
+      },
+      "contractId": "CCHWYD3ODPCJI7PF3UBBIWYXYQLCS6GU4BAWRIUFPJF7DORZWD7YQUFI",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "upkeep:shared",
+      "title": "Extend TTL of the 3 WASM code entries + 2 shared instances",
+      "category": "shared-upkeep",
+      "txHash": "53db20a1a0ac37eb4f0db8e05f223ca21e59330c40cc062c64565606254777cf",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/53db20a1a0ac37eb4f0db8e05f223ca21e59330c40cc062c64565606254777cf",
+      "ledger": 6297146,
+      "executedAt": "2026-12-17T12:09:33.443Z",
+      "fees": {
+        "feeChargedStroops": "606796562",
+        "feeChargedXlm": "60.6796562",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "606796462",
+          "nonRefundable": "1493",
+          "refundable": "606794969",
+          "rent": "606794969"
+        },
+        "declared": {
+          "maxFee": "697818856",
+          "resourceFee": "697818756",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "91022294",
+        "resources": {
+          "instructions": 0,
+          "diskReadBytes": 0,
+          "writeBytes": 0,
+          "readOnlyEntries": 5,
+          "readWriteEntries": 0
+        }
+      },
+      "notes": "Extended 5 shared entries to 30 days; the smart-account code entry gained 397442 ledgers (23 days, it had 7 days left).",
+      "reusedFromEarlierRun": true
+    },
+    {
+      "id": "deploy:smart-account",
+      "title": "Deploy the user's smart account (constructor adds 2 rules and installs the policy)",
+      "category": "per-user",
+      "txHash": "005e3b7afb07e9118dd37bb162d23a7f651f67a4041d407afa8921334a04f763",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/005e3b7afb07e9118dd37bb162d23a7f651f67a4041d407afa8921334a04f763",
+      "ledger": 6297190,
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "fees": {
+        "feeChargedStroops": "1448197",
+        "feeChargedXlm": "0.1448197",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "1448097",
+          "nonRefundable": "20733",
+          "refundable": "1427364",
+          "rent": "1423828"
+        },
+        "declared": {
+          "maxFee": "1667105",
+          "resourceFee": "1667005",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "218908",
+        "resources": {
+          "instructions": 4030306,
+          "diskReadBytes": 0,
+          "writeBytes": 2312,
+          "readOnlyEntries": 5,
+          "readWriteEntries": 10
+        }
+      },
+      "notes": "Rent prepaid by the deployment: instance live until ledger 6418149 (7 days)."
+    },
+    {
+      "id": "fund:smart-account",
+      "title": "Deliver XLM to the smart account (SAC transfer signed by the relayer; creates the account's balance entry with 30 days of rent)",
+      "category": "per-transaction",
+      "txHash": "5f7e85559d7119381fdfe6a72e861a2f0f6c44598f4dc1b874547bef98b9db7d",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/5f7e85559d7119381fdfe6a72e861a2f0f6c44598f4dc1b874547bef98b9db7d",
+      "ledger": 6297191,
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "fees": {
+        "feeChargedStroops": "498603",
+        "feeChargedXlm": "0.0498603",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "498503",
+          "nonRefundable": "5735",
+          "refundable": "492768",
+          "rent": "492299"
+        },
+        "declared": {
+          "maxFee": "577322",
+          "resourceFee": "577222",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "78719",
+        "resources": {
+          "instructions": 242286,
+          "diskReadBytes": 144,
+          "writeBytes": 368,
+          "readOnlyEntries": 1,
+          "readWriteEntries": 2
+        }
+      }
+    },
+    {
+      "id": "transfer:owner-first",
+      "title": "First SAC transfer signed by the user's key (includes the 30-day TTL top-up of the account's entries)",
+      "category": "per-transaction",
+      "txHash": "a09d3e9213ef55d0cf5742750a07dbc1fa2185e5515551061847b234cceb33f7",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/a09d3e9213ef55d0cf5742750a07dbc1fa2185e5515551061847b234cceb33f7",
+      "ledger": 6297192,
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "fees": {
+        "feeChargedStroops": "2475437",
+        "feeChargedXlm": "0.2475437",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "2475337",
+          "nonRefundable": "11568",
+          "refundable": "2463769",
+          "rent": "2462011"
+        },
+        "declared": {
+          "maxFee": "2849798",
+          "resourceFee": "2849698",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "374361",
+        "resources": {
+          "instructions": 3394942,
+          "diskReadBytes": 144,
+          "writeBytes": 832,
+          "readOnlyEntries": 10,
+          "readWriteEntries": 4
+        }
+      }
+    },
+    {
+      "id": "transfer:owner",
+      "title": "SAC transfer signed by the user's Ed25519 key only (steady state)",
+      "category": "per-transaction",
+      "txHash": "d0cd8295b3281f7f41d7f2fa4cb32372510dad81730f00e138f896220d2ef42a",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d0cd8295b3281f7f41d7f2fa4cb32372510dad81730f00e138f896220d2ef42a",
+      "ledger": 6297193,
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "fees": {
+        "feeChargedStroops": "190211",
+        "feeChargedXlm": "0.0190211",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "190111",
+          "nonRefundable": "11605",
+          "refundable": "178506",
+          "rent": "176748"
+        },
+        "declared": {
+          "maxFee": "221792",
+          "resourceFee": "221692",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "31581",
+        "resources": {
+          "instructions": 3403769,
+          "diskReadBytes": 144,
+          "writeBytes": 912,
+          "readOnlyEntries": 10,
+          "readWriteEntries": 4
+        }
+      }
+    },
+    {
+      "id": "transfer:over-limit",
+      "title": "Owner-signed transfer above the daily limit (rejected in simulation, never submitted)",
+      "category": "rejected",
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "rejection": {
+        "simulationError": "HostError: Error(Auth, InvalidAction)",
+        "contractError": "Error(Contract, #3221)",
+        "failingContract": "CCHWYD3ODPCJI7PF3UBBIWYXYQLCS6GU4BAWRIUFPJF7DORZWD7YQUFI"
+      }
+    },
+    {
+      "id": "transfer:admin",
+      "title": "SAC transfer above the limit, signed by owner + recovery keys (first use of the admin rule, includes its 30-day TTL top-up)",
+      "category": "per-transaction",
+      "txHash": "59e7bfbff0ad584974ab5574b1ac77cf6d1202921f5b98f4553e376f77f7b1aa",
+      "explorer": "https://stellar.expert/explorer/testnet/tx/59e7bfbff0ad584974ab5574b1ac77cf6d1202921f5b98f4553e376f77f7b1aa",
+      "ledger": 6297194,
+      "executedAt": "2026-12-17T12:13:17.411Z",
+      "fees": {
+        "feeChargedStroops": "935684",
+        "feeChargedXlm": "0.0935684",
+        "inclusionFeeStroops": "100",
+        "resourceFee": {
+          "total": "935584",
+          "nonRefundable": "10213",
+          "refundable": "925371",
+          "rent": "924902"
+        },
+        "declared": {
+          "maxFee": "1079291",
+          "resourceFee": "1079191",
+          "inclusionFee": "100"
+        },
+        "refundedStroops": "143607",
+        "resources": {
+          "instructions": 3843234,
+          "diskReadBytes": 144,
+          "writeBytes": 440,
+          "readOnlyEntries": 8,
+          "readWriteEntries": 3
+        }
+      }
+    }
+  ]
+}
