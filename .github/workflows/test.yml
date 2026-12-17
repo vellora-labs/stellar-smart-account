@@ -1,0 +1,79 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  contracts:
+    name: Contracts (cargo test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # rustup ships with the GitHub-hosted runner, so no third-party action is needed.
+      # A rust-toolchain.toml in the repository, if present, takes precedence.
+      - name: Install Rust stable and the Soroban wasm target
+        run: |
+          rustup toolchain install stable --profile minimal --target wasm32v1-none
+          rustup default stable
+          rustc --version
+          cargo --version
+
+      - name: Unit tests
+        run: cargo test --workspace --locked
+
+  stellar-classic:
+    name: packages/stellar-classic (test + typecheck)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/stellar-classic
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: packages/stellar-classic/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      # Unit tests mock Horizon; nothing here touches the network.
+      - name: Unit tests
+        run: npm test
+
+      - name: Typecheck
+        run: npm run typecheck
+
+  demo:
+    name: demo (typecheck)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: demo
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: demo/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck

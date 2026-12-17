@@ -1,0 +1,33 @@
+# Rust / Soroban build output
+target/
+**/*.rs.bk
+
+# stellar-cli and the older soroban-cli keep local identities (secret keys)
+# and network settings in these directories. Never commit them.
+.stellar/
+.soroban/
+
+# Soroban SDK test snapshots, regenerated on every `cargo test`.
+test_snapshots/
+
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Secrets and keys
+.env*
+*.secret*
+*.key
+*.pem
+keys/
+.keys/
+secrets/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
