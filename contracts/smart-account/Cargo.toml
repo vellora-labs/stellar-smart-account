@@ -1,0 +1,25 @@
+[package]
+name = "smart-account"
+description = "Per-user smart account: an Ed25519 key with a daily spending limit, built on OpenZeppelin stellar-accounts."
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[package.metadata.stellar]
+cargo_inherit = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+stellar-accounts = { workspace = true }
+stellar-contract-utils = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+ed25519-dalek = { workspace = true }
+ed25519-verifier = { workspace = true }
+spending-limit-policy = { workspace = true }
